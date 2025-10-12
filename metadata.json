@@ -1,0 +1,5 @@
+{
+  "name": "AI Duplicate Song Finder",
+  "description": "An intelligent tool that scans your music folders, analyzes file names and properties using the Gemini API, and identifies potential duplicate songs, even when names, types, or sizes differ slightly. It provides a confidence score for each potential match.",
+  "requestFramePermissions": []
+}
